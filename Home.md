@@ -7,10 +7,12 @@ Project WBS
       * [ ] Mock for integration tests
       * [ ] Demand/offer spec for example Application
       * [ ] Sample market strategy for requestor. (as Lib or Service?)
-      * [ ] golemapp.py expose events on task as pub/sub service
-      * [ ] golemapp.py expose demand createtion on brass protocol.
       * [ ] Market API on golem Brass
-   * [ ] Activiti API
+         * [ ] golemapp.py expose events on task as pub/sub service
+         * [ ] golemapp.py expose demand createtion on brass protocol.
+         * [ ] golem-client of Market API on golem Brass
+      
+   * [ ] Activity API
       * TODO
       * ....
    * [ ] SDK for golem
