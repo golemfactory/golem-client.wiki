@@ -1,0 +1,20 @@
+Project WBS
+
+* [ ] Golem Client Demo
+   * [ ] Choose Use Case (Application) for API demo
+   * [ ] Market API
+      * [ ] REST Spec
+      * [ ] Mock for integration tests
+      * [ ] Demand/offer spec for example Application
+      * [ ] Sample market strategy for requestor. (as Lib or Service?)
+      * [ ] golemapp.py expose events on task as pub/sub service
+      * [ ] golemapp.py expose demand createtion on brass protocol.
+   * [ ] Activiti API
+      * TODO
+      * ....
+   * [ ] SDK for golem
+      * [ ] Python SDK
+      * [ ] Rust SDK
+      * [ ] Java SDK
+      * [ ] C#/Net SDK
+
