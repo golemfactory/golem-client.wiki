@@ -18,3 +18,6 @@ Project WBS
       * [ ] Java SDK
       * [ ] C#/Net SDK
 
+ * [ ] New Cli
+    * [ ] Documentation Update
+    * [ ] Tests & Review
