@@ -3,7 +3,7 @@ Project WBS
 * [ ] Golem Client Demo
    * [ ] Choose Use Case (Application) for API demo
    * [ ] Market API
-      * [ ] REST Spec
+      * [ ] REST Spec (align swagger with latest docs)
       * [ ] Mock for integration tests
       * [ ] Demand/offer spec for example Application
       * [ ] Sample market strategy for requestor. (as Lib or Service?)
