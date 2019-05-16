@@ -1,16 +1,17 @@
-Project WBS
+Project [WBS](https://docs.google.com/spreadsheets/d/1RGGj8ArXySmYVywczyXRAqiUrUlCA9VuhA81zGSUmiA/edit#gid=0)
 
 * [ ] Golem Client Demo
    * [ ] Choose Use Case (Application) for API demo
-   * [ ] daemon mode handling REST 
+   * [ ] daemon mode with REST server and RPC client 
    * [ ] Market API
-      * [ ] REST Spec (align swagger[link] with latest docs[link])
+      * [ ] REST Spec (align [swagger](https://github.com/golemfactory/golem-model/blob/market-api/market/spec/market-api.yaml) with latest [docs](https://docs.google.com/document/d/1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg))
       * [ ] Mock for integration tests
         * [ ] skeleton / "shell"
         * [ ] persistence / sqlite for emulating network with multiple actors
         * [ ] consecutive commands: subscribe, collect, create/approveAgreement,...
-        * [ ] underlying protocol refresh and align [link needed]
-      * [ ] Demand/offer spec for example Application
+        * [ ] Demand / Offer matching: [doc](https://docs.google.com/document/d/1yTupuRsN9DKVrK1TPhM6dBxKCAPk0wCB8KxRf57ZkV4) + [@stranger80 impl](https://github.com/stranger80/golem-market-api)
+      * [ ] underlying protocol refresh and align [wip docs](https://github.com/golemfactory/golem-model/tree/market-api/market/spec/src)
+      * [ ] Demand/offer spec for example Application [current standars](https://github.com/golemfactory/golem-architecture/blob/draft/standards/cheat_sheet.md)
       * [ ] Sample market strategy for requestor. (as Lib or Service?)
       * [ ] Market API on golem Brass
          * [ ] golemapp.py expose events on task as pub/sub service
@@ -26,6 +27,6 @@ Project WBS
       * [ ] Java SDK
       * [ ] C#/Net SDK
 
- * [ ] New Cli
+ * [ ] New [golemcli](https://docs.google.com/document/d/1euDJ0hMnAs6zgdygefOc6obcgQDUcGWsuI1fw8AS0L8)
     * [ ] Documentation Update
     * [ ] Tests & Review
