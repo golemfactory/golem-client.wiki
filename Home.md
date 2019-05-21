@@ -1,7 +1,7 @@
 Project [WBS](https://docs.google.com/spreadsheets/d/1RGGj8ArXySmYVywczyXRAqiUrUlCA9VuhA81zGSUmiA/edit#gid=0)
 
 * [ ] Golem Client Demo
-   * [ ] Choose Use Case (Application) for API demo
+   * [X] Choose Use Case (Application) for API demo
    * [ ] daemon mode with REST server and RPC client 
    * [ ] Market API
       * [ ] REST Spec (align [swagger](https://github.com/golemfactory/golem-model/blob/market-api/market/spec/market-api.yaml) with latest [docs](https://docs.google.com/document/d/1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg)) [#35](https://github.com/golemfactory/golem-client/issues/35)
