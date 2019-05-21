@@ -4,7 +4,7 @@ Project [WBS](https://docs.google.com/spreadsheets/d/1RGGj8ArXySmYVywczyXRAqiUrU
    * [ ] Choose Use Case (Application) for API demo
    * [ ] daemon mode with REST server and RPC client 
    * [ ] Market API
-      * [ ] REST Spec (align [swagger](https://github.com/golemfactory/golem-model/blob/market-api/market/spec/market-api.yaml) with latest [docs](https://docs.google.com/document/d/1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg))
+      * [ ] REST Spec (align [swagger](https://github.com/golemfactory/golem-model/blob/market-api/market/spec/market-api.yaml) with latest [docs](https://docs.google.com/document/d/1Zny_vfgWV-hcsKS7P-Kdr3Fb0dwfl-6T_cYKVQ9mkNg)) #35
       * [ ] Mock for integration tests
         * [ ] skeleton / "shell"
         * [ ] persistence / sqlite for emulating network with multiple actors
